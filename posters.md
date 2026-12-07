@@ -9,6 +9,6 @@ title: Posters and presentations
 
 Poster on using recombinant oncolytic adenoviruses carrying immune-checkpoint transgenes to deliver tumour-specific immunotherapy
 
-![Poster preview](assets/poster 1.jpg)
+![Poster preview](assets/Poster1.jpg)
 
 [Download poster (PDF)](assets/2970706_Poster.pdf)
