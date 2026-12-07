@@ -21,7 +21,7 @@ response and resistance].
 
 ## Explore
 
-- [Projects](projects)
+- [Projects](projects.md)
 - [CV (PDF)](assets/cv.pdf)
 - [LinkedIn](https://www.linkedin.com/in/adithi-haralike-rathnakar-4008b0397)
 - [GitHub](https://github.com/Adithi-Haralike-Rathnakar)
