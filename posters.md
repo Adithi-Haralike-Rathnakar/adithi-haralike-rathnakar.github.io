@@ -4,11 +4,11 @@ title: Posters and presentations
 
 # Posters and presentations
 
-## [Poster title]
-**[Event/conference/module], [Month Year]** | [Poster or oral]
+## Viral Vaccination in Cancer Therapy
+**Hallmarks of Cancer, Oct 2024** | Poster
 
-[One-sentence summary: question, method, main finding.]
+Poster on using recombinant oncolytic adenoviruses carrying immune-checkpoint transgenes to deliver tumour-specific immunotherapy
 
 ![Poster preview](assets/poster1.png)
 
-[Download poster (PDF)](assets/poster1.pdf)
+[Download poster (PDF)](assets/2970706_Poster.pdf)
