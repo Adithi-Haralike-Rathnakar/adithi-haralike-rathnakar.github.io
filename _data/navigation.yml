@@ -1,0 +1,11 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "Projects"
+    url: /projects/
+  - title: "Posters"
+    url: /posters/
+  - title: "Coursework"
+    url: /coursework/
+  - title: "CV"
+    url: /assets/cv.pdf
