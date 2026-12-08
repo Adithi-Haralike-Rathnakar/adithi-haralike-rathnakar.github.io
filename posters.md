@@ -1,5 +1,8 @@
 ---
-title: Posters and presentations
+title: "Posters and presentations"
+layout: single
+permalink: /posters/
+author_profile: true
 ---
 
 ## Viral Vaccination in Cancer Therapy
