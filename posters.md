@@ -7,7 +7,7 @@ title: Posters and presentations
 
 Poster on using recombinant oncolytic adenoviruses carrying immune-checkpoint transgenes to deliver tumour-specific immunotherapy
 
-[Poster preview](assets/Poster1.jpg)
+![Poster preview](assets/Poster1.jpg)
 
 [Download poster (PDF)](assets/2970706_Poster.pdf)
 
@@ -16,16 +16,16 @@ Poster on using recombinant oncolytic adenoviruses carrying immune-checkpoint tr
 
 Poster on immune checkpoint inhibitors in triple-negative breast cancer, explaining the PD-1/PD-L1 pathway and how these drugs restore T-cell attack 
 
-[Poster preview](assets/Poster2.jpg)
+![Poster preview](assets/Poster2.jpg)
 
 [Download poster (PDF)](assets/2970706H_Poster.pdf)
 
-## Silencing BRIP1 in Triple Negative Breast Cancer
+## Silencing BRIP1 in Breast Cancer Cell Lines
 **Undergrad Dissertation on Breast Cancer, May 2024** | Poster
  
 Poster presenting my BACH1/BRIP1 silencing project in breast cancer cells, shown at EXPRO 2024 Conference
 
-[Poster review](assets/Poster3.png)
+![Poster review](assets/Poster3.png)
 
 [Download poster (PDF)](assets/Expro_poster.pdf)
 
