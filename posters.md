@@ -30,3 +30,19 @@ Poster presenting my BACH1/BRIP1 silencing project in breast cancer cells, shown
 [Poster review](assets/Poster3.png)
 
 [Download poster (PDF)](assets/Expro_poster.pdf)
+
+
+## HIV Drug Nelfinavir and Ibrutinib Combination in Chronic Lymphocytic Leukaemia
+**Cancer Resaerch and Precision Onvology, Aug 2025**| Presentation
+
+The 14-slide presentation of my MSc project, covering the rationale, the aims, the synergy results and future directions 
+
+[Download Presentation (PDF)](assets/2970706h_final_presentation.pdf)
+
+## Research Proposal 
+**Cancer Resaerch and Precision Onvology, Jun 2025**| Presentation
+
+The research proposal for my MSc project, setting out four aims, a hypothesis, a 12-week plan, ethical considerations and the expected impact of the nelfinavir–ibrutinib study
+
+[Download Presentation (PDF)](assets/Research_Proposal.pdf)
+
