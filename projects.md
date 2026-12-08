@@ -75,7 +75,7 @@ Supervisor: Dr Dinesh Upadhya
 
 ## 4. Faculty demographics analysis in SAS
 
-**Group project (team of 4) | NMAM Institute of Technology | May 2023**
+**Group project Team Lead (team of 4) | NMAM Institute of Technology | May 2023**
 
 Built a SAS program that imported a 60-record dataset, then formatted names, summarised gender and cadre distributions, calculated average experience by department, and produced charts. It exported everything as an automated PDF report.
 
