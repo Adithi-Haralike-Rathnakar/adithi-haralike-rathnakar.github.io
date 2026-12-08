@@ -2,12 +2,11 @@
 title: Projects
 ---
 
-# Projects
-
 ## 1. Nelfinavir and ibrutinib combination in chronic lymphocytic leukaemia (CLL)
 
-**MSc dissertation | University of Glasgow | May-Sep 2025**
-Supervisor: Prof. Alison M. Michie | Paul O'Gorman Leukaemia Research Centre
+**MSc dissertation, University of Glasgow, May-Sep 2025**
+
+**Supervisor:** Prof. Alison M. Michie | Paul O'Gorman Leukaemia Research Centre
 
 **Question:** Can the HIV drug nelfinavir (NFR) sensitise CLL cells to ibrutinib (IBR), a BTK inhibitor, by activating eEF2K and limiting protein synthesis?
 
@@ -36,8 +35,9 @@ Supervisor: Prof. Alison M. Michie | Paul O'Gorman Leukaemia Research Centre
 
 ## 2. Silencing the DNA-repair gene BRIP1/BACH1 in breast cancer cells
 
-**Final-year project | Yenepoya Research Centre, India | Jan-May 2024**
-Supervisors: Dr Suparna Laha, Dr Harshitha M. Jathanna
+**Final-year project, Yenepoya Research Centre, India, Jan-May 2024**
+
+**Supervisors:** Dr Suparna Laha, Dr Harshitha M. Jathanna
 
 **Question:** BRIP1 supports homologous recombination repair. Could silencing it help overcome PARP-inhibitor resistance in breast cancer?
 
@@ -62,8 +62,9 @@ Supervisors: Dr Suparna Laha, Dr Harshitha M. Jathanna
 
 ## 3. iPSC and exosome research training
 
-**Research trainee | Centre for Molecular Neurosciences, KMC Manipal | Jun-Jul 2023**
-Supervisor: Dr Dinesh Upadhya
+**Research trainee, Centre for Molecular Neurosciences, KMC Manipal | Jun-Jul 2023**
+
+**Supervisor:** Dr Dinesh Upadhya
 
 **Focus:** iPSC-derived neuronal models, extracellular vesicles (exosomes) and nanoparticle drug delivery in neurodegeneration.
 
