@@ -6,7 +6,7 @@ title: Projects
 
 **MSc dissertation, University of Glasgow, May-Sep 2025**
 
-**Supervisor:** Prof. Alison M. Michie | Paul O'Gorman Leukaemia Research Centre
+**Supervisor:** Prof. Alison M. Michie, Paul O'Gorman Leukaemia Research Centre
 
 **Question:** Can the HIV drug nelfinavir (NFR) sensitise CLL cells to ibrutinib (IBR), a BTK inhibitor, by activating eEF2K and limiting protein synthesis?
 
@@ -62,7 +62,7 @@ title: Projects
 
 ## 3. iPSC and exosome research training
 
-**Research trainee, Centre for Molecular Neurosciences, KMC Manipal | Jun-Jul 2023**
+**Research trainee, Centre for Molecular Neurosciences, KMC Manipal, Jun-Jul 2023**
 
 **Supervisor:** Dr Dinesh Upadhya
 
@@ -76,7 +76,7 @@ title: Projects
 
 ## 4. Faculty demographics analysis in SAS
 
-**Group project Team Lead (team of 4) | NMAM Institute of Technology | May 2023**
+**Group project Team Lead (team of 4), NMAM Institute of Technology, May 2023**
 
 Built a SAS program that imported a 60-record dataset, then formatted names, summarised gender and cadre distributions, calculated average experience by department, and produced charts. It exported everything as an automated PDF report.
 
