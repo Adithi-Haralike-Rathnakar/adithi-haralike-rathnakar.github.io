@@ -33,9 +33,8 @@ title: Coursework
 [Download (PDF)](assets/Drug_discovery_and_development.pdf)
 
 
-## Critical Review: MYC and KRAS Suppress Interferon Signalling in Pancreatic Cancer
-
-**Cancer Research and Precision Oncology (BIOL5339), 2025** | Critical review
+## Critical Review: MYC and KRAS Suppress Interferon Signalling in Pancreatic Cancer (Cancer Evolution, 2025)
+**Type** | Critical review of a published paper deciphering every detail and discussing the alternative methodology, limitations and future work.
 
 **What I did:** Critical review of a research paper showing that MYC and KRAS together suppress type I interferon signalling and immune-cell infiltration in pancreatic ductal adenocarcinoma. I summarised each section, assessed data quality and controls, and evaluated the paper's significance and weaknesses, including its reliance on bulk RNA-seq and mouse models.
 
