@@ -1,5 +1,9 @@
 ---
-title: Projects
+
+title: "Projects"
+layout: single
+permalink: /projects/
+author_profile: true
 ---
 
 ## 1. Nelfinavir and ibrutinib combination in chronic lymphocytic leukaemia (CLL)
