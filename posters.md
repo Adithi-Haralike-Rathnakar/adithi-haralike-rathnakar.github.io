@@ -2,8 +2,6 @@
 title: Posters and presentations
 ---
 
-# Posters and presentations
-
 ## Viral Vaccination in Cancer Therapy
 **Hallmarks of Cancer, Oct 2024** | Poster
 
