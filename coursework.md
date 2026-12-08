@@ -1,5 +1,8 @@
 ---
-title: Coursework
+title: "Coursework"
+layout: single
+permalink: /coursework/
+author_profile: true
 ---
 
 ## Cancer Seminar Summaries (Cancer Seminar Series, 2025)
