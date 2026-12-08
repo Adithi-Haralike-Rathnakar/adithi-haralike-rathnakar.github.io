@@ -29,7 +29,8 @@ Supervisor: Prof. Alison M. Michie | Paul O'Gorman Leukaemia Research Centre
 
 **Tools:** flow cytometry, qPCR, Western blot, GraphPad Prism, CalcuSyn, Image Studio
 
-[Add a figure, e.g. the synergy bubble plot: `![Synergy plot](assets/cll-synergy.png)`]
+![Synergy Plot](assets/Synergy_Plot_for_MEC1_48hr_and_72hr.png)    
+![MEC1 KD Blots](assets/MEC1_KD_Blots.png)
 
 ---
 
@@ -49,13 +50,13 @@ Supervisors: Dr Suparna Laha, Dr Harshitha M. Jathanna
 **Key results**
 - BRIP1 protein was expressed in all three cell lines and clearly reduced after siRNA transfection.
 - Ki-67 was higher in MCF-7 and MDA-MB-468 than in MDA-MB-231.
-- RT-PCR showed higher BRIP1 expression in MDA-MB-468 than in MDA-MB-231. The MCF-7 RT-PCR failed and needs repeating.
+- RT-PCR showed higher BRIP1 expression in MDA-MB-468 than in MDA-MB-231. The MCF-7 RT-PCR failed and needs to be repeated.
 
 **Next steps:** Quantify Ki-67 and gamma-H2AX after silencing, and run cell-cycle analysis by flow cytometry.
 
 **Tools:** siRNA transfection, Western blot, RT-PCR, immunofluorescence, ImageJ, GraphPad Prism
 
-[Add a figure, e.g. the post-transfection blot: `![BRIP1 knockdown](assets/brip1-blot.png)`]
+![BRIP1 knockdown](assets/BRIP1_transfected.png)
 
 ---
 
@@ -66,9 +67,9 @@ Supervisor: Dr Dinesh Upadhya
 
 **Focus:** iPSC-derived neuronal models, extracellular vesicles (exosomes) and nanoparticle drug delivery in neurodegeneration.
 
-**What I did:** BSL-2 culture of iPSCs and HEK293T cells, PEG-based exosome isolation, Nanoparticle Tracking Analysis, MTT viability assays, immunofluorescence, H&E staining, Western blotting and TaqMan qPCR.
+**What I did:** BSL-2 culture of iPSCs and HEK293T cells; PEG-based exosome isolation; Nanoparticle Tracking Analysis; MTT viability assays; immunofluorescence; H&E staining; Western blotting; and TaqMan qPCR.
 
-**Outcome:** Wrote a 21-page report documenting each protocol and the principles behind it.
+**Outcome:** Wrote a 21-page report documenting each protocol and its principles.
 
 ---
 
@@ -81,7 +82,3 @@ Built a SAS program that imported a 60-record dataset, then formatted names, sum
 **Skills:** SAS (PROC FREQ, MEANS, TABULATE, SGPLOT), data cleaning, automated reporting
 
 ---
-
-## Currently developing
-
-- NGS data analysis: [add a GitHub project here once you have one, e.g. variant calling on a public dataset]
