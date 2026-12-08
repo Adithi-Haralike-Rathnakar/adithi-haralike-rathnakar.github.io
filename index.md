@@ -1,16 +1,12 @@
-# Adithi Haralike Rathnakar
 
-**MSc Cancer Research & Precision Oncology | University of Glasgow**
+**MSc Cancer Research & Precision Oncology, University of Glasgow**
 
 ## About
 
 I am a cancer biologist with hands-on research experience in
 leukaemia drug-combination studies, DNA-repair gene silencing in
-breast cancer, and stem-cell models. I am applying for PhD
-positions in [your target area, e.g. cancer genomics and
-precision oncology], with a particular interest in [specific
-question, e.g. how tumour DNA-repair biology shapes treatment
-response and resistance].
+breast cancer, and stem-cell models. I am applying for a PhD
+positions in translation focusing on Acute Myeloid Leukaemia and Breast Cancer with a particular interest in drug resistance and finding alternative pathways or targets to overcome it.
 
 ## Research interests
 
