@@ -14,7 +14,7 @@ Poster on using recombinant oncolytic adenoviruses carrying immune-checkpoint tr
 [Download poster (PDF)](assets/2970706_Poster.pdf)
 
 ## Immune Checkpoint Inhibitors for Cancer Immunotherapy
-## Cancer Immunology and Immunotherapy, Jan 2025 | **Poster**
+**Cancer Immunology and Immunotherapy, Jan 2025** | Poster
 
 Poster on immune checkpoint inhibitors in triple-negative breast cancer, explaining the PD-1/PD-L1 pathway and how these drugs restore T-cell attack 
 
@@ -23,9 +23,10 @@ Poster on immune checkpoint inhibitors in triple-negative breast cancer, explain
 [Download poster (PDF)](assets/2970706H_Poster.pdf)
 
 ## Silencing BRIP1 in Triple Negative Breast Cancer
-** Undergrad Dissertation on Breast Cancer, May 2024** | Poster
+**Undergrad Dissertation on Breast Cancer, May 2024** | Poster
  
- Poster presenting my BACH1/BRIP1 silencing project in breast cancer cells, shown at EXPRO 2024 Conference
+Poster presenting my BACH1/BRIP1 silencing project in breast cancer cells, shown at EXPRO 2024 Conference
 
 [Poster review](assets/Poster3.png)
+
 [Download poster (PDF)](assets/Expro_poster.pdf)
