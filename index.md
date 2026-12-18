@@ -25,7 +25,7 @@ position in translation focusing on Acute Myeloid Leukaemia and Breast Cancer wi
 - [Projects](projects.md)
 - [Posters and presentations](posters.md)
 - [Courseworks](Couresework.md)
-- [CV (PDF)](assets/Adithi_Haralike_Rathnakar_DRFZ_CV.pdf)
+- [CV (PDF)](cv.md)
 - [LinkedIn](https://www.linkedin.com/in/adithi-haralike-rathnakar-4008b0397)
 - [GitHub](https://github.com/Adithi-Haralike-Rathnakar)
 
